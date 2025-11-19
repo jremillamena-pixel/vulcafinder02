@@ -1,0 +1,23 @@
+{
+  "manifestPort": 19000,
+  "manifestHost": "0.0.0.0",
+  "https": false,
+  "dev": false,
+  "minify": true,
+  "sendTo": "",
+  "maxWorkers": 4,
+  "tunnel": {
+    "subdomain": "vulcafinder-app",
+    "region": "us"
+  },
+  "packager": {
+    "assetExts": ["bin", "txt", "jpg", "png", "json", "gif", "webp", "svg", "ttf", "woff", "woff2", "eot", "mp4", "webm", "wav", "mp3", "m4a", "aac", "oga"],
+    "sourceExts": ["expo.ts", "expo.tsx", "expo.js", "expo.jsx", "ts", "tsx", "js", "jsx", "json", "wasm", "svg"],
+    "platforms": ["ios", "android", "web"]
+  },
+  "resolver": {
+    "assetExts": ["bin", "txt", "jpg", "png", "json", "gif", "webp", "svg", "ttf", "woff", "woff2", "eot", "mp4", "webm", "wav", "mp3", "m4a", "aac", "oga"],
+    "sourceExts": ["expo.ts", "expo.tsx", "expo.js", "expo.jsx", "ts", "tsx", "js", "jsx", "json", "wasm", "svg"],
+    "platforms": ["ios", "android", "web"]
+  }
+}

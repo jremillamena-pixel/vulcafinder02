@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "VulcaFinder",
+    "slug": "vulcafinder-capstone",
+    "scheme": "vulca",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "description": "Your trusted automotive service finder - connecting drivers with reliable mechanics and service centers",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FAFC"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "packagerOpts": {
+      "config": "metro.config.js",
+      "https": false,
+      "port": 19000
+    },
+    "developmentClient": {
+      "silentLaunch": true
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vulcafinder.app",
+      "buildNumber": "1.0.0",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.vulcafinder.app",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "ACCESS_WIFI_STATE",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow VulcaFinder to use your location to find nearby automotive services."
+        }
+      ]
+    ],
+    "experiments": {
+      "tsconfigPaths": true,
+      "typedRoutes": false
+    },
+    "extra": {
+      "performance": {
+        "enableHermes": true,
+        "enableNetworkInspector": false
+      },
+      "eas": {
+        "projectId": "614cd9e3-a961-4c7b-a4aa-c0f8005c5065"
+      }
+    }
+  }
+}
